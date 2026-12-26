@@ -122,30 +122,6 @@ footer{background:#070507;border-top:1px solid #552035}
 .voice-player audio{display:block;width:100%;margin-top:18px;accent-color:#d92c61}
 .voice-player-note{font-size:11px;color:#a9959e;margin-top:12px}
 
-
-/* PREMIUM TRIAL WEEK */
-.trial-section{position:relative;overflow:hidden;background:radial-gradient(ellipse at 85% 20%,#c21b4b30,transparent 42%),linear-gradient(135deg,#10070d,#210a16 55%,#090609)}
-.trial-section:before{content:"🍒";position:absolute;right:4%;top:5%;font-size:clamp(110px,22vw,260px);opacity:.055;transform:rotate(-14deg);pointer-events:none}
-.trial-shell{position:relative;padding:clamp(28px,5vw,58px);border:1px solid #b43a60;background:linear-gradient(120deg,#1d0b14ed,#10080df2);box-shadow:0 28px 90px #0009}
-.trial-kicker{display:inline-flex;align-items:center;gap:9px;color:#ffd2dd;font-size:10px;font-weight:850;letter-spacing:.24em;text-transform:uppercase}
-.trial-kicker:before{content:"";width:27px;height:1px;background:#ff789e}
-.trial-title{font-size:clamp(42px,7vw,82px);line-height:.98;letter-spacing:-.075em;margin:20px 0;color:#fff8fa}
-.trial-title span{color:#ff8dab;text-shadow:0 0 30px #d51b5240}
-.trial-intro{max-width:720px;color:#e0cbd2;font-size:clamp(15px,2vw,18px);line-height:1.8}
-.trial-dates{display:flex;flex-wrap:wrap;gap:12px;margin:27px 0}
-.trial-date{padding:13px 17px;border:1px solid #8e3452;background:#ffffff08;color:#ffd2dd;font-weight:800;letter-spacing:.06em}
-.trial-perks{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:30px 0}
-.trial-perk{padding:22px;border:1px solid #693047;background:linear-gradient(145deg,#2a101d,#11090e)}
-.trial-perk b{display:block;color:#ff9ab5;font-size:17px;margin:9px 0 4px}
-.trial-perk span{font-size:12px;color:#cbb9c1}
-.trial-schedule{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:26px 0}
-.trial-time{padding:19px;border-left:2px solid #e32659;background:#ffffff08}
-.trial-time strong{display:block;color:#ffb3c7;font-size:13px;letter-spacing:.08em}
-.trial-time span{font-size:24px;font-weight:850;letter-spacing:-.04em}
-.trial-address{padding:18px 20px;margin-top:22px;border:1px solid #713047;background:#ffffff06;color:#f5dce4}
-.trial-note{font-size:11px;line-height:1.7;color:#bbaab1;margin-top:17px;max-width:850px}
-@media(max-width:700px){.trial-perks{grid-template-columns:1fr}.trial-schedule{grid-template-columns:1fr}.trial-shell{padding:25px 20px}}
-
 </style>
 
 <script type="application/ld+json">
@@ -184,32 +160,10 @@ footer{background:#070507;border-top:1px solid #552035}
 <header><div class="wrap nav">
 <a class="brand" href="#home"><span class="brand-mark">🍒</span><span>ЗИМНЯЯ ВИШНЯ<small>ЗВУК · КИНО · ИГРЫ</small></span></a>
 <button class="menu" id="menu" aria-expanded="false" aria-controls="links">Меню ☰</button>
-<nav class="links" id="links" aria-label="Основная навигация"><a href="#about">О проекте</a><a href="history.html">История проекта</a><a href="#cinema">Кино и игры</a><a href="#tour">Экскурсия</a><a href="#equipment">Оборудование</a><a href="#voice">Аудиопрезентация</a><a href="#qr">QR-код сайта</a><a href="#sound">Звук</a><a href="#sweet">Сладкая зона</a><a href="#events">Афиша</a><a href="#trial">Пробная неделя</a><a href="#founder">Основатель</a><a href="memorial.html">Память Андрея</a><a class="nav-cta" href="#visit">Записаться</a></nav>
+<nav class="links" id="links" aria-label="Основная навигация"><a href="#about">О проекте</a><a href="history.html">История проекта</a><a href="#cinema">Кино и игры</a><a href="#tour">Экскурсия</a><a href="#equipment">Оборудование</a><a href="#voice">Аудиопрезентация</a><a href="#qr">QR-код сайта</a><a href="#sound">Звук</a><a href="#sweet">Сладкая зона</a><a href="#events">Афиша</a><a href="#founder">Основатель</a><a href="memorial.html">Память Андрея</a><a class="nav-cta" href="#visit">Записаться</a></nav>
 </div></header>
 <main id="home">
 <section class="hero"><div class="wrap hero-inner"><div class="eyebrow">PRIVATE EXPERIENCE · АЛЕКСЕЕВКА</div><h1>ЗВУК.<br><span>КИНО.</span><br>ЭМОЦИИ<span>.</span></h1><p class="lead">«Зимняя Вишня» — пространство, где встречаются музыка, большой экран и видеоигры. Атмосфера рубинового света, выразительного звука, большого экрана и игровых впечатлений. Своя история — в каждой детали.</p><div class="actions"><a class="btn" href="#visit">ЗАПИСАТЬСЯ НА ПОСЕЩЕНИЕ ↗</a><a class="btn ghost" href="#about">ОТКРЫТЬ ПРОЕКТ</a></div><div class="hero-meta"><span><b>🍒</b> Авторский проект</span><span><b>RUBY</b> Особая атмосфера</span><span><b>150 ₽</b> стоимость посещения</span><span><b>Алексеевка</b> Белгородская область</span></div></div></section>
-
-<section id="trial" class="trial-section">
- <div class="wrap"><div class="trial-shell">
-  <div class="trial-kicker">Специальное событие · декабрь 2026</div>
-  <h2 class="trial-title">Пробная неделя<br><span>«Зимней Вишни».</span></h2>
-  <p class="trial-intro">Приглашаем познакомиться с проектом, атмосферой музыки, кино и игр. В эти дни вход бесплатный — а к хорошему вечеру мы подготовили угощения и приятные привилегии.</p>
-  <div class="trial-dates"><div class="trial-date">15—22 ДЕКАБРЯ 2026</div><div class="trial-date">ВХОД БЕСПЛАТНЫЙ</div></div>
-  <div class="trial-perks">
-   <article class="trial-perk"><div class="icon">🍿</div><b>Попкорн — бесплатно</b><span>Угощение для гостей пробной недели.</span></article>
-   <article class="trial-perk"><div class="icon">🍭</div><b>Сладкая вата — бесплатно</b><span>Воздушное сладкое настроение в подарок.</span></article>
-   <article class="trial-perk"><div class="icon">🍒</div><b>Особые привилегии</b><span>Знакомство с проектом и специальные условия для первых гостей.</span></article>
-  </div>
-  <h3 class="title" style="font-size:clamp(25px,3.5vw,38px);margin-bottom:10px">Время работы</h3>
-  <div class="trial-schedule">
-   <div class="trial-time"><strong>ПОНЕДЕЛЬНИК — ЧЕТВЕРГ</strong><span>16:00—22:00</span></div>
-   <div class="trial-time"><strong>ПЯТНИЦА — ВОСКРЕСЕНЬЕ</strong><span>16:00—23:00</span></div>
-  </div>
-  <div class="trial-address"><strong>📍 Адрес:</strong> Алексеевка, 2-й переулок Никитина, 17 (бывший магазин «Алексей»).</div>
-  <div class="actions"><a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSe0nZw6Z3axcu-mOgRDxh2fqkiTjYSMvLFhPIVN2fD9HIwoLA/viewform?usp=sf_link" target="_blank" rel="noopener noreferrer">ОСТАВИТЬ ЗАЯВКУ ↗</a><a class="btn ghost" href="tel:+79202036007">УТОЧНИТЬ ВРЕМЯ ПО ТЕЛЕФОНУ</a></div>
-  <p class="trial-note">Посещение возможно по предварительному согласованию и при наличии свободных мест. Отправка заявки не является автоматическим подтверждением: организатор отдельно свяжется с вами и согласует время. Бесплатные угощения предоставляются в период пробной недели при наличии.</p>
- </div></div>
-</section>
 
 <section id="about"><div class="wrap"><div class="head"><div><div class="eyebrow">01 / Идея проекта</div><h2 class="title">Больше, чем просто<br><span class="accent">экран и колонки.</span></h2><p class="desc">«Зимняя Вишня» развивается как личное пространство для знакомства со звуком, кино и интерактивными развлечениями.</p></div><span class="num">О ПРОЕКТЕ</span></div><div class="about"><div class="statement"><h3>Своя атмосфера.<br>Свой звук. Своя история.</h3><p>В основе проекта — интерес к профессиональному звуку, акустике, кинотехнике и игровым системам. Пространство постепенно развивается и оснащается.</p></div><div class="stats"><div class="stat"><strong>150 ₽</strong><span>Стоимость одного часа</span></div><div class="stat"><strong>🍒</strong><span>Фирменный символ проекта</span></div><div class="stat"><strong>Звук</strong><span>Акустика и аудиосистема</span></div><div class="stat"><strong>Кино</strong><span>Проектор и большой экран</span></div></div></div></div></section>
 <section class="dark" id="project-history"><div class="wrap"><div class="head"><div><div class="eyebrow">История и развитие</div><h2 class="title">У проекта есть<br><span class="accent">своя история.</span></h2><p class="desc">«Зимняя Вишня» — частный авторский проект в Алексеевке, созданный вокруг интереса к профессиональному звуку, акустике, кино и видеоиграм.</p></div><span class="num">БИОГРАФИЯ ПРОЕКТА</span></div><div class="statement"><h3>От личной идеи — к собственному пространству</h3><p>Инициатор и руководитель проекта — Токарь Антон Александрович. Идея «Зимней Вишни» выросла из увлечения звуковой техникой, акустическими системами и организацией пространства для музыки, кино и игр. Проект развивался поэтапно: формировалась концепция, подбиралось оборудование, создавались визуальный стиль, сайт и материалы для гостей.</p><p>Сегодня «Зимняя Вишня» представляет собой авторскую концепцию объединённого пространства отдыха и развлечений в Алексеевке Белгородской области. На сайте опубликованы сведения об оборудовании, игровых и киноформатах, сладкой зоне, событиях и порядке предварительной записи.</p><p>Подробная история, этапы развития и сведения об основателе собраны на отдельной странице.</p><div class="actions"><a class="btn" href="history.html">ЧИТАТЬ БИОГРАФИЮ ПРОЕКТА ↗</a></div></div></div></section>
