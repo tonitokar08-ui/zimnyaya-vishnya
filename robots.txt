@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://tonitok08-ui.github.io/zimnyaya-vishnya/sitemap.xml
+Sitemap: https://tonitokar08-ui.github.io/zimnyaya-vishnya/sitemap.xml
