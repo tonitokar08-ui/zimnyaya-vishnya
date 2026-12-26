@@ -40,7 +40,7 @@ footer{padding:30px 0;color:#9b8991;font-size:11px}.foot{display:flex;justify-co
 
 .qr-section{display:grid;grid-template-columns:1fr auto;gap:30px;align-items:center;padding:clamp(26px,5vw,48px);border:1px solid #87445c;background:radial-gradient(ellipse at 85% 10%,#a82d5138,transparent 48%),#171014}
 .qr-card{width:min(100%,280px);padding:16px;background:#fff;border:1px solid #d34b70;box-shadow:0 18px 50px #0008;text-align:center}
-.qr-card img{display:block;width:100%;height:auto;image-rendering:pixelated}
+.qr-card img{display:block;width:100%;height:auto;image-rendering:auto}
 .qr-card span{display:block;margin-top:10px;color:#24131b;font-size:11px;font-weight:800;letter-spacing:.12em}
 .qr-url{display:block;margin-top:12px;color:var(--rose);font-size:12px;overflow-wrap:anywhere}
 @media(max-width:700px){.qr-section{grid-template-columns:1fr}.qr-card{width:min(100%,260px);margin:auto}}
@@ -172,17 +172,17 @@ body{background-image:radial-gradient(ellipse at 50% -10%,#16344a55,transparent 
   "@graph": [
     {
       "@type": "WebSite",
-      "@id": "https://tonitok08-ui.github.io/zimnyaya-vishnya/#website",
-      "url": "https://tonitok08-ui.github.io/zimnyaya-vishnya/",
+      "@id": "https://tonitokar08-ui.github.io/zimnyaya-vishnya/#website",
+      "url": "https://tonitokar08-ui.github.io/zimnyaya-vishnya/",
       "name": "Зимняя Вишня — Алексеевка",
       "inLanguage": "ru-RU",
       "description": "Официальный сайт и история частного авторского проекта «Зимняя Вишня» в Алексеевке Белгородской области."
     },
     {
       "@type": "Organization",
-      "@id": "https://tonitok08-ui.github.io/zimnyaya-vishnya/#organization",
+      "@id": "https://tonitokar08-ui.github.io/zimnyaya-vishnya/#organization",
       "name": "Зимняя Вишня",
-      "url": "https://tonitok08-ui.github.io/zimnyaya-vishnya/",
+      "url": "https://tonitokar08-ui.github.io/zimnyaya-vishnya/",
       "description": "Частный авторский проект в Алексеевке Белгородской области: звук, кино, видеоигры и досуговые мероприятия.",
       "areaServed": {
         "@type": "City",
@@ -205,7 +205,7 @@ body{background-image:radial-gradient(ellipse at 50% -10%,#16344a55,transparent 
 
 <header><div class="wrap nav">
 <a class="brand" href="#home"><span class="brand-mark">🍒</span><span>ЗИМНЯЯ ВИШНЯ<small>ЗВУК · КИНО · ИГРЫ</small></span></a>
-<button class="menu" id="menu" aria-expanded="false" aria-controls="links">Меню ☰</button>
+<button class="menu" id="menu" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="links">Меню ☰</button>
 <nav class="links" id="links" aria-label="Основная навигация"><a href="#about">О проекте</a><a href="#memorial">Память</a><a href="history.html">История проекта</a><a href="#cinema">Кино и игры</a><a href="#tour">Экскурсия</a><a href="#equipment">Оборудование</a><a href="#voice">Аудиопрезентация</a><a href="#qr">QR-код сайта</a><a href="#sound">Звук</a><a href="#sweet">Сладкая зона</a><a href="#events">Афиша</a><a href="#founder">Основатель</a><a href="#candidates">Кандидаты в сооснователи</a><a href="#memorial">Мемориальная доска</a><a href="memorial.html">Память Андрея</a><a class="nav-cta" href="#visit">Записаться</a></nav>
 </div></header>
 <main id="home">
@@ -256,8 +256,8 @@ body{background-image:radial-gradient(ellipse at 50% -10%,#16344a55,transparent 
 <footer><div class="wrap foot"><strong>🍒 ЗИМНЯЯ ВИШНЯ</strong><span>Алексеевка · Белгородская область</span><span>Основатель: Токарь Антон Александрович</span><span>© <span id="year"></span></span></div></footer>
 <script>
 const menu=document.getElementById('menu'),links=document.getElementById('links');
-menu.addEventListener('click',()=>{const open=links.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));menu.textContent=open?'Закрыть ×':'Меню ☰'});
-links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{links.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.textContent='Меню ☰'}));
+menu.addEventListener('click',()=>{const open=links.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));menu.textContent=open?'Закрыть ×':'Меню ☰';menu.setAttribute('aria-label',open?'Закрыть меню':'Открыть меню')});
+links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{links.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.textContent='Меню ☰';menu.setAttribute('aria-label','Открыть меню')}));
 document.getElementById('year').textContent=new Date().getFullYear();
 const snow=document.getElementById('snowfall');
 if(snow&&!window.matchMedia('(prefers-reduced-motion: reduce)').matches){
